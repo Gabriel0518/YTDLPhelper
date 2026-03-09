@@ -1,0 +1,448 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.YTDLPHelper-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources",
+      "importPath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "YTDLPHelper",
+      "moduleOutputPath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules/YTDLPHelper.swiftmodule",
+      "objects" : [
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "YTDLPHelper_main",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "dramadownload"
+      ],
+      "outputFileMapPath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules/YTDLPHelper.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift",
+        "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift"
+      ],
+      "tempsPath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "YTDLPHelper" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "YTDLPHelper",
+      "-package-name",
+      "dramadownload",
+      "-c",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift",
+      "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift",
+      "-I",
+      "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "YTDLPHelper_main",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "dramadownload",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "YTDLPHelper" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist"
+    },
+    "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources"
+    },
+    "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList"
+    },
+    "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "YTDLPHelper-arm64-apple-macosx26.0-debug.exe": ["<YTDLPHelper-arm64-apple-macosx26.0-debug.exe>"]
+  "YTDLPHelper-arm64-apple-macosx26.0-debug.module": ["<YTDLPHelper-arm64-apple-macosx26.0-debug.module>"]
+  "main": ["<YTDLPHelper-arm64-apple-macosx26.0-debug.exe>","<YTDLPHelper-arm64-apple-macosx26.0-debug.module>"]
+  "test": ["<YTDLPHelper-arm64-apple-macosx26.0-debug.exe>","<YTDLPHelper-arm64-apple-macosx26.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper":
+    is-mutated: true
+commands:
+  "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist"]
+    description: "Write auxiliary file /Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist"
+
+  "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift"]
+    outputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources"]
+    description: "Write auxiliary file /Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources"
+
+  "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o"]
+    outputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList"
+
+  "/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<YTDLPHelper-arm64-apple-macosx26.0-debug.exe>":
+    tool: phony
+    inputs: ["<YTDLPHelper-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    outputs: ["<YTDLPHelper-arm64-apple-macosx26.0-debug.exe>"]
+
+  "<YTDLPHelper-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules/YTDLPHelper.swiftmodule"]
+    outputs: ["<YTDLPHelper-arm64-apple-macosx26.0-debug.module>"]
+
+  "C.YTDLPHelper-arm64-apple-macosx26.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList"]
+    outputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/YTDLPHelper"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug","-o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper","-module-name","YTDLPHelper","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_YTDLPHelper_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-Xlinker","-add_ast_path","-Xlinker","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules/YTDLPHelper.swiftmodule","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.YTDLPHelper-arm64-apple-macosx26.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist"]
+    outputs: ["<YTDLPHelper-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/YTDLPHelper"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper-entitlement.plist","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper"]
+
+  "C.YTDLPHelper-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift","/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources"]
+    outputs: ["/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/AppSettings.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadTask.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/VideoFormat.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ProcessRunner.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPService.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadManager.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/ContentView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/DownloadListView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/FormatPickerView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/SettingsView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/URLInputView.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/YTDLPHelperApp.swift.o","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules/YTDLPHelper.swiftmodule"]
+    description: "Compiling Swift Module 'YTDLPHelper' (12 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","YTDLPHelper","-emit-dependencies","-emit-module","-emit-module-path","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules/YTDLPHelper.swiftmodule","-output-file-map","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/output-file-map.json","-incremental","-c","@/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/YTDLPHelper.build/sources","-I","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j8","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/gabriel/Documents/DramaDownload/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","YTDLPHelper_main","-swift-version","6","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","dramadownload"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/gabriel/Documents/DramaDownload/YTDLPHelper/","/Users/gabriel/Documents/DramaDownload/Package.swift","/Users/gabriel/Documents/DramaDownload/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

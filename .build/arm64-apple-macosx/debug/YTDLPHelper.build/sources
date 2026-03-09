@@ -1,0 +1,12 @@
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift
+/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift
