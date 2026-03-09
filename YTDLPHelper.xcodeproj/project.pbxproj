@@ -1,0 +1,385 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07BDA4B378FF949340CA6D4C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CDAEB6E05CB7A60A5B75C9CA /* Assets.xcassets */; };
+		0F59D3986EB7808E8AD1E8F6 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29B18C496343441140F46615 /* DownloadManager.swift */; };
+		2FD1F3AB7D72AF72CDAAE256 /* URLInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2889EB031DF46BCA4C4B6B45 /* URLInputView.swift */; };
+		30419900DF23C3B04B0F46C6 /* DownloadTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6040A47B2F01EAA2F02754EC /* DownloadTask.swift */; };
+		3473CF79CC11E3CFF1C32A32 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CFCE9A9DF397036909D4B01 /* AppSettings.swift */; };
+		7872CE6A0C7471AC4219A8E3 /* DownloadListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F4B6FE64CFF509F3D8D70D /* DownloadListView.swift */; };
+		7EF54E32E816572A9ED4A76A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05DF590603B5024C287AFE95 /* SettingsView.swift */; };
+		842657436A316B8B30016AFE /* YTDLPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6620DD87AE9A8171EF50B32E /* YTDLPService.swift */; };
+		BC7D4691093203F63127532C /* YTDLPHelperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A59CB8EC5851A9A08DAF53 /* YTDLPHelperApp.swift */; };
+		BD32C83D20E1F2127AD74E32 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C83DF729FA5E03CDDF41D18 /* ContentView.swift */; };
+		CF85D63212259EEC23F34E62 /* ProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EB77E758B7EF83F7397730A /* ProcessRunner.swift */; };
+		D42DD833B3C88AD04DB566EC /* VideoFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757D315A2B39FFCC49D5C66E /* VideoFormat.swift */; };
+		D75D8BFB169B02561FA23E9A /* FormatPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDD46A8C052A7495ACEE689E /* FormatPickerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03A59CB8EC5851A9A08DAF53 /* YTDLPHelperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTDLPHelperApp.swift; sourceTree = "<group>"; };
+		05DF590603B5024C287AFE95 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1C83DF729FA5E03CDDF41D18 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2889EB031DF46BCA4C4B6B45 /* URLInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLInputView.swift; sourceTree = "<group>"; };
+		29B18C496343441140F46615 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		3CFCE9A9DF397036909D4B01 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		4EB77E758B7EF83F7397730A /* ProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessRunner.swift; sourceTree = "<group>"; };
+		6040A47B2F01EAA2F02754EC /* DownloadTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadTask.swift; sourceTree = "<group>"; };
+		6620DD87AE9A8171EF50B32E /* YTDLPService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTDLPService.swift; sourceTree = "<group>"; };
+		757D315A2B39FFCC49D5C66E /* VideoFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoFormat.swift; sourceTree = "<group>"; };
+		84F4B6FE64CFF509F3D8D70D /* DownloadListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadListView.swift; sourceTree = "<group>"; };
+		BDD11C75B9DA4AB623655334 /* YTDLPHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YTDLPHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDAEB6E05CB7A60A5B75C9CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DDD46A8C052A7495ACEE689E /* FormatPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatPickerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3A299FC82F14674CC88D660B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4EB77E758B7EF83F7397730A /* ProcessRunner.swift */,
+				6620DD87AE9A8171EF50B32E /* YTDLPService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6161BBA3CDB7F31B4072DC95 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3CFCE9A9DF397036909D4B01 /* AppSettings.swift */,
+				6040A47B2F01EAA2F02754EC /* DownloadTask.swift */,
+				757D315A2B39FFCC49D5C66E /* VideoFormat.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		ABB6DE9BC1CDBF45CD26B8E0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1C83DF729FA5E03CDDF41D18 /* ContentView.swift */,
+				84F4B6FE64CFF509F3D8D70D /* DownloadListView.swift */,
+				DDD46A8C052A7495ACEE689E /* FormatPickerView.swift */,
+				05DF590603B5024C287AFE95 /* SettingsView.swift */,
+				2889EB031DF46BCA4C4B6B45 /* URLInputView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AE28BA27A830C2D714537EB1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CDAEB6E05CB7A60A5B75C9CA /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AEEBEB49DF38C0D2805E5841 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BDD11C75B9DA4AB623655334 /* YTDLPHelper.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B2A1B2DFCE1BC9517DD6EF00 = {
+			isa = PBXGroup;
+			children = (
+				B56E973F9798517D8E853762 /* YTDLPHelper */,
+				AEEBEB49DF38C0D2805E5841 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B56E973F9798517D8E853762 /* YTDLPHelper */ = {
+			isa = PBXGroup;
+			children = (
+				03A59CB8EC5851A9A08DAF53 /* YTDLPHelperApp.swift */,
+				6161BBA3CDB7F31B4072DC95 /* Models */,
+				AE28BA27A830C2D714537EB1 /* Resources */,
+				3A299FC82F14674CC88D660B /* Services */,
+				F7DB0CD9D24C39064DFA988C /* ViewModels */,
+				ABB6DE9BC1CDBF45CD26B8E0 /* Views */,
+			);
+			path = YTDLPHelper;
+			sourceTree = "<group>";
+		};
+		F7DB0CD9D24C39064DFA988C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				29B18C496343441140F46615 /* DownloadManager.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A20A87A4A905DDD1D62DBCFF /* YTDLPHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F66D1ABD980943137174C88D /* Build configuration list for PBXNativeTarget "YTDLPHelper" */;
+			buildPhases = (
+				D8E1B68012E288E37F69B08E /* Sources */,
+				D23D10F0266EEF9B93208DD2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YTDLPHelper;
+			packageProductDependencies = (
+			);
+			productName = YTDLPHelper;
+			productReference = BDD11C75B9DA4AB623655334 /* YTDLPHelper.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E2E730A8A377607553C8A261 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 4DD63C8D73B54EAFCE40F190 /* Build configuration list for PBXProject "YTDLPHelper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B2A1B2DFCE1BC9517DD6EF00;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AEEBEB49DF38C0D2805E5841 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A20A87A4A905DDD1D62DBCFF /* YTDLPHelper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D23D10F0266EEF9B93208DD2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07BDA4B378FF949340CA6D4C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D8E1B68012E288E37F69B08E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3473CF79CC11E3CFF1C32A32 /* AppSettings.swift in Sources */,
+				BD32C83D20E1F2127AD74E32 /* ContentView.swift in Sources */,
+				7872CE6A0C7471AC4219A8E3 /* DownloadListView.swift in Sources */,
+				0F59D3986EB7808E8AD1E8F6 /* DownloadManager.swift in Sources */,
+				30419900DF23C3B04B0F46C6 /* DownloadTask.swift in Sources */,
+				D75D8BFB169B02561FA23E9A /* FormatPickerView.swift in Sources */,
+				CF85D63212259EEC23F34E62 /* ProcessRunner.swift in Sources */,
+				7EF54E32E816572A9ED4A76A /* SettingsView.swift in Sources */,
+				2FD1F3AB7D72AF72CDAAE256 /* URLInputView.swift in Sources */,
+				D42DD833B3C88AD04DB566EC /* VideoFormat.swift in Sources */,
+				BC7D4691093203F63127532C /* YTDLPHelperApp.swift in Sources */,
+				842657436A316B8B30016AFE /* YTDLPService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		19FDF35B3975A53008538F38 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = YTDLPHelper;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabriel.ytdlphelper;
+				PRODUCT_NAME = YTDLPHelper;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		2F7FD66E50B241B5A4181EC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = YTDLPHelper;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabriel.ytdlphelper;
+				PRODUCT_NAME = YTDLPHelper;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		8F43BC0A2F1F3B300F104B01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E2F61EEA72240B9029F18EBF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4DD63C8D73B54EAFCE40F190 /* Build configuration list for PBXProject "YTDLPHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F43BC0A2F1F3B300F104B01 /* Debug */,
+				E2F61EEA72240B9029F18EBF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F66D1ABD980943137174C88D /* Build configuration list for PBXNativeTarget "YTDLPHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F7FD66E50B241B5A4181EC2 /* Debug */,
+				19FDF35B3975A53008538F38 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E2E730A8A377607553C8A261 /* Project object */;
+}

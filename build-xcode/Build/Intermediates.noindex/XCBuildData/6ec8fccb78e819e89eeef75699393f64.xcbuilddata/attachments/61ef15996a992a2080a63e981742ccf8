@@ -1,0 +1,76 @@
+{
+  "" : {
+    "const-values" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.swiftconstvalues",
+    "dependencies" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.d",
+    "diagnostics" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.dia",
+    "emit-module-dependencies" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary-emit-module.dia",
+    "pch" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.swiftdeps"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/AppSettings.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/AppSettings.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/AppSettings.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/DownloadTask.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadTask.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadTask.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadTask.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/VideoFormat.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/VideoFormat.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/VideoFormat.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/VideoFormat.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/ProcessRunner.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/ProcessRunner.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/ProcessRunner.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/ProcessRunner.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Services/YTDLPService.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPService.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPService.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPService.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/ViewModels/DownloadManager.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadManager.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadManager.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadManager.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/ContentView.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/DownloadListView.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadListView.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadListView.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/DownloadListView.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/FormatPickerView.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/FormatPickerView.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/FormatPickerView.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/FormatPickerView.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/SettingsView.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Views/URLInputView.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/URLInputView.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/URLInputView.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/URLInputView.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/YTDLPHelperApp.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelperApp.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelperApp.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelperApp.o"
+  },
+  "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

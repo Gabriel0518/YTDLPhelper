@@ -1,0 +1,31 @@
+name: YTDLPHelper
+options:
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+targets:
+  YTDLPHelper:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: YTDLPHelper
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gabriel.ytdlphelper
+        PRODUCT_NAME: YTDLPHelper
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: YTDLPHelper
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+schemes:
+  YTDLPHelper:
+    build:
+      targets:
+        YTDLPHelper: all
+    run:
+      config: Debug
+    archive:
+      config: Release

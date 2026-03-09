@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>4F9C2CA7-548D-4D6E-854B-097714F0A49C</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>4F9C2CA7-548D-4D6E-854B-097714F0A49C.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>YTDLPHelper project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>YTDLPHelper</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>794716407.88959503</real>
+			<key>timeStoppedRecording</key>
+			<real>794716424.65532196</real>
+			<key>title</key>
+			<string>Building project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>4F9C2CA7-548D-4D6E-854B-097714F0A49C</string>
+		</dict>
+		<key>992D2816-DC73-43DD-922C-7FBC61D453EA</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>992D2816-DC73-43DD-922C-7FBC61D453EA.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>YTDLPHelper project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>YTDLPHelper</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Cleaning project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>794716276.98355901</real>
+			<key>timeStoppedRecording</key>
+			<real>794716277.41856694</real>
+			<key>title</key>
+			<string>Cleaning project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>992D2816-DC73-43DD-922C-7FBC61D453EA</string>
+		</dict>
+		<key>D3AAED35-D07D-43E2-B46B-7E7A62901271</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>D3AAED35-D07D-43E2-B46B-7E7A62901271.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>YTDLPHelper project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>YTDLPHelper</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Cleaning project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>794716407.16708601</real>
+			<key>timeStoppedRecording</key>
+			<real>794716407.88560998</real>
+			<key>title</key>
+			<string>Cleaning project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>D3AAED35-D07D-43E2-B46B-7E7A62901271</string>
+		</dict>
+		<key>DF11B0D9-51C9-443C-8069-F4A3673E69E7</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>DF11B0D9-51C9-443C-8069-F4A3673E69E7.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>YTDLPHelper project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>YTDLPHelper</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>794716277.42229104</real>
+			<key>timeStoppedRecording</key>
+			<real>794716292.97961497</real>
+			<key>title</key>
+			<string>Building project YTDLPHelper with scheme YTDLPHelper and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>DF11B0D9-51C9-443C-8069-F4A3673E69E7</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

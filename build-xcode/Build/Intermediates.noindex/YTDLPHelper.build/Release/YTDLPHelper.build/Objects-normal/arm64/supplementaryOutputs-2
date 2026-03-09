@@ -1,0 +1,12 @@
+{
+  "/Users/gabriel/Documents/DramaDownload/YTDLPHelper/Models/AppSettings.swift" : {
+    "abi-baseline-json" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper.abi.json",
+    "const-values" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.swiftconstvalues",
+    "dependencies" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.d",
+    "diagnostics" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-primary.dia",
+    "objc-header" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper-Swift.h",
+    "swiftdoc" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper.swiftdoc",
+    "swiftmodule" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper.swiftmodule",
+    "swiftsourceinfo" : "/Users/gabriel/Documents/DramaDownload/build-xcode/Build/Intermediates.noindex/YTDLPHelper.build/Release/YTDLPHelper.build/Objects-normal/arm64/YTDLPHelper.swiftsourceinfo"
+  }
+}

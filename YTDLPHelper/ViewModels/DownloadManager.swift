@@ -18,8 +18,12 @@ final class DownloadManager: ObservableObject {
     private var terminationIntents: [UUID: TerminationIntent] = [:]
     private let service = YTDLPService()
 
-    init(settings: AppSettings = AppSettings()) {
+    init(settings: AppSettings) {
         self.settings = settings
+    }
+
+    convenience init() {
+        self.init(settings: AppSettings())
     }
 
     func addDownload(url: String, format: VideoFormat? = nil) {
